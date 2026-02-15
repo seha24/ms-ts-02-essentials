@@ -37,54 +37,48 @@ function log(message: string): void {
 //----------------------------------------------------------------------------------------------------------------
 //------------------------------------ 32. Functions As Types
 
-const logMsg = (msg: string) => {
-  console.log(msg);
-};
+// const logMsg = (msg: string) => {
+//   console.log(msg);
+// };
 
-// function performJob(cb: Function) {
-//   cb();
+// // function performJob(cb: Function) {
+// //   cb();
+// // }
+
+// function performJob(cb: (msg: string) => void) {
+//   cb('job done!');
 // }
 
-function performJob(cb: (msg: string) => void) {
-  cb('job done!');
-}
+// performJob(logMsg);
+// // performJob(log);
 
-performJob(logMsg);
-// performJob(log);
+// type User = {
+//   name: string;
+//   age: number;
+//   greet: () => {};
+// };
 
-type User = {
-  name: string;
-  age: number;
-  greet: () => {};
-};
+// let user1: User = {
+//   name: 'Charlie',
+//   age: 33,
+//   greet() {
+//     console.log('hello there');
+//     return this.name;
+//   },
+// };
 
-let user1: User = {
-  name: 'Charlie',
-  age: 33,
-  greet() {
-    console.log('hello there');
-    return this.name;
-  },
-};
+// let user2: User = {
+//   name: 'John locke',
+//   age: 54,
+//   // greet() {
+//   //   console.log('The Island brought us here');
+//   //   return this.name;
+//   // },
+//   greet: () => {
+//     console.log('The Island brought us here');
+//     return user2.name;
+//   },
+// };
 
-let user2: User = {
-  name: 'John locke',
-  age: 54,
-  // greet() {
-  //   console.log('The Island brought us here');
-  //   return this.name;
-  // },
-  greet: () => {
-    console.log('The Island brought us here');
-    return user2.name;
-  },
-};
-
-user1.greet();
-user2.greet();
-
-//----------------------------------------------------------------------------------------------------------------
-//----------------------------------------------------------------------------------------------------------------
-//----------------------------------------------------------------------------------------------------------------
-//----------------------------------------------------------------------------------------------------------------
-//------------------------------------ 32. Functions As Types
+// user1.greet();
+// user2.greet();
