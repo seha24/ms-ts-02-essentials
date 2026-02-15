@@ -71,17 +71,31 @@ possibleResults = [1, 2];
 //   age: 34,
 // };
 
-let user: {
-  name: string;
-  age: number | string;
-  hobbies: (string | number)[];
-  role: {
-    description: string;
-    id: number;
-  };
-} = {
-  name: 'jack',
-  age: 34,
-  hobbies: ['cooking', 2],
-  role: { description: 'coding', id: 1 },
-};
+// let user: {
+//   name: string;
+//   age: number | string;
+//   hobbies: (string | number)[];
+//   role: {
+//     description: string;
+//     id: number;
+//   };
+// } = {
+//   name: 'jack',
+//   age: 34,
+//   hobbies: ['cooking', 2],
+//   role: { description: 'admin', id: 1 },
+// };
+
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//------------------------------------ 24. Tricky The Must Not Be Null Type
+
+// let val1: {} = null;
+// let val2: {} = undefined;
+let val3: {} = 0;
+let val4: {} = {};
+// let val: {} = 'some text';
+
+const someObj = {};
