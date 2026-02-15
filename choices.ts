@@ -34,12 +34,37 @@
 //----------------------------------------------------------------------------------------------------------------
 //------------------------------------ 27. Being Specific With Literal Types
 
-let userRole: 'admin' | 'editor' | 'guest' = 'admin';
+// let userRole: 'admin' | 'editor' | 'guest' = 'admin';
 
+// userRole = 'editor';
+
+// let possibleResults: [1 | -1, 1 | -1];
+
+// possibleResults = [1, 1];
+// possibleResults = [1, -1];
+// possibleResults = [-1, -1];
+
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//------------------------------------ 28. Type Aliases & Custom Types
+
+// type MyNumber = number;
+type Role = 'admin' | 'editor' | 'guest';
+
+type user = {
+  name: string;
+  age: number;
+  role: Role;
+  permission: string[];
+};
+
+// let userRole: 'admin' | 'editor' | 'guest' = 'admin';
+let userRole: Role = 'admin';
 userRole = 'editor';
 
 let possibleResults: [1 | -1, 1 | -1];
 
-possibleResults = [1, 1];
-possibleResults = [1, -1];
-possibleResults = [-1, -1];
+// function access(role: 'admin' | 'editor' | 'guest') {}
+function access(role: Role) {}
