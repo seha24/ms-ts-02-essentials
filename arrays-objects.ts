@@ -17,3 +17,9 @@
 
 // let hobbies = ['sports', 'coding', 'cooking'];
 let hobbies: string[] = ['sports', 'coding', 'cooking'];
+
+// let users: string[];
+let users: (string | number)[];
+users = ['user1', 1, 'user2', 2];
+users.push(5);
+users.push('5');
