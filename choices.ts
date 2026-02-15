@@ -4,26 +4,42 @@
 //----------------------------------------------------------------------------------------------------------------
 //------------------------------------ 26. Working with Enums
 
-enum Role {
-  Admin,
-  Editor,
-  Guest,
-}
-
 // enum Role {
-//   Admin = 'admin',
-//   Editor = 'editor',
-//   Guest = 'guest',
-// }
-
-// enum Role {
-//   Admin = 1,
+//   Admin,
 //   Editor,
 //   Guest,
 // }
 
-// let userRole: Role = 0;
-let userRole: Role = Role.Admin;
-userRole = Role.Guest;
+// // enum Role {
+// //   Admin = 'admin',
+// //   Editor = 'editor',
+// //   Guest = 'guest',
+// // }
 
-console.log(userRole);
+// // enum Role {
+// //   Admin = 1,
+// //   Editor,
+// //   Guest,
+// // }
+
+// // let userRole: Role = 0;
+// let userRole: Role = Role.Admin;
+// userRole = Role.Guest;
+
+// console.log(userRole);
+
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//------------------------------------ 27. Being Specific With Literal Types
+
+let userRole: 'admin' | 'editor' | 'guest' = 'admin';
+
+userRole = 'editor';
+
+let possibleResults: [1 | -1, 1 | -1];
+
+possibleResults = [1, 1];
+possibleResults = [1, -1];
+possibleResults = [-1, -1];

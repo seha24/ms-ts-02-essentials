@@ -54,10 +54,10 @@ users = ['user1', 1, 'user2', 2];
 users.push(5);
 users.push('5');
 
-let possibleResults: [number, number];
+// let possibleResults: [number, number];
 // let possibleResults: [number, string];
 
-possibleResults = [1, 2];
+// possibleResults = [1, 2];
 // possibleResults = [1, 2, 3];
 
 //----------------------------------------------------------------------------------------------------------------
