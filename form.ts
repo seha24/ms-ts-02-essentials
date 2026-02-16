@@ -23,5 +23,23 @@
 // const inputEl = document.getElementById('user-name');
 // console.log(inputEl!.value);
 
-const inputEl = document.getElementById('user-name');
-console.log(inputEl?.value);
+// const inputEl = document.getElementById('user-name');
+// console.log(inputEl?.value);
+
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------------------
+//------------------------------------ 36. Type Casting
+
+// const inputEl = document.getElementById('user-name')!;
+// console.log(inputEl.value);
+
+// const inputEl = document.getElementById('user-name');
+// console.log(inputEl!.value);
+
+// const inputEl = document.getElementById('user-name') as HTMLInputElement | null;
+// console.log(inputEl?.value);
+
+// const inputEl = document.getElementById('user-name') as HTMLInputElement;
+// console.log(inputEl.value);
